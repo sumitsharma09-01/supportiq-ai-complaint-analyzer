@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SupportIQ – AI Complaint Analyzer
 
-## Getting Started
+## Overview
 
-First, run the development server:
+SupportIQ is a full-stack complaint management system built with Next.js and MariaDB. It allows users to register, log in, submit complaints, analyze them using Google Gemini AI, and manage them through a professional dashboard.
+
+---
+
+## Features
+
+- User Registration
+- User Login & Logout
+- Session Authentication
+- Dashboard
+- Create Complaint
+- View Complaint
+- Edit Complaint
+- Delete Complaint
+- AI Complaint Analysis
+- Sentiment Detection
+- Priority Classification
+- Suggested Reply Generation
+- MariaDB Database
+
+---
+
+## Tech Stack
+
+Frontend
+- Next.js 16
+- React
+- TypeScript
+- Tailwind CSS
+
+
+Backend
+- Next.js Server Actions
+- MariaDB
+- Google Gemini AI
+
+---
+
+## Installation
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Database
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+MariaDB
 
-## Learn More
+Tables
 
-To learn more about Next.js, take a look at the following resources:
+- users
+- complaints
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## AI Features
 
-## Deploy on Vercel
+Google Gemini AI analyzes:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Complaint Category
+- Priority
+- Sentiment
+- Summary
+- Suggested Reply
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Future Improvements
+
+- Complaint Search
+- Filters
+- Admin Panel
+- Email Notifications
+- Analytics Dashboard
+
+---
+
+## Author
+
+Sumit Kumar Sharma
